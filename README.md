@@ -14,7 +14,7 @@
 
 **Databases:** MongoDB, MySQL, Microsoft SQL Server
 
-**Tools:** Git, GitHub, Linux
+**Tools:** Git, GitHub, Linux, Figma
 
 ## 🚀 Featured Projects
 
